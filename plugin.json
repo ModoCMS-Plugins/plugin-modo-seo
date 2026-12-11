@@ -1,0 +1,19 @@
+{
+  "id": "modo-seo",
+  "name": "Modo SEO",
+  "version": "1.0.0",
+  "author": "multicolor-rgb",
+  "author_url": "https://ko-fi.com/multicolorplugins",
+  "plugin_url": "https://github.com/ModoCMS-Plugins/plugin-modo-seo",
+  "donate_url": "https://ko-fi.com/multicolorplugins",
+  "entry": "modo-seo.php",
+  "license": "MIT",
+  "description": "Meta robots, słowo kluczowe, Twitter Cards, schema.org JSON-LD oraz audyt SEO treści. Bez zewnętrznych usług i CDN.",
+  "description_en": "Meta robots, focus keywords, Twitter Cards, schema.org JSON-LD and an on-database SEO audit. No external services or CDN.",
+  "languages": ["pl", "en"],
+  "tags": ["seo", "meta", "schema", "twitter-cards", "audit"],
+  "requires": {
+    "php": ">=8.0",
+    "modo": ">=3.0"
+  }
+}
