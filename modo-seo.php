@@ -7,6 +7,7 @@
  * Author URI: https://ko-fi.com/multicolorplugins
  * Plugin URI: https://github.com/ModoCMS-Plugins/plugin-modo-seo
  * Text Domain: modo-seo
+ * Credits: MetaRobots by Mike Henken; BetterSEO by CE Team (functional inspiration).
  *
  * @package ModoSeo
  */

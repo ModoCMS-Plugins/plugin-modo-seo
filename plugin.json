@@ -10,10 +10,33 @@
   "license": "MIT",
   "description": "Meta robots, słowo kluczowe, Twitter Cards, schema.org JSON-LD oraz audyt SEO treści. Bez zewnętrznych usług i CDN.",
   "description_en": "Meta robots, focus keywords, Twitter Cards, schema.org JSON-LD and an on-database SEO audit. No external services or CDN.",
-  "languages": ["pl", "en"],
-  "tags": ["seo", "meta", "schema", "twitter-cards", "audit"],
+  "languages": [
+    "pl",
+    "en"
+  ],
+  "tags": [
+    "seo",
+    "meta",
+    "schema",
+    "twitter-cards",
+    "audit"
+  ],
   "requires": {
     "php": ">=8.0",
     "modo": ">=3.0"
-  }
+  },
+  "credits": [
+    {
+      "name": "MetaRobots",
+      "author": "Mike Henken",
+      "url": "https://github.com/GetSimpleCMS-CE-plugins/plugin-MetaRobots",
+      "note": "Functional inspiration only; independent implementation for Modo CMS."
+    },
+    {
+      "name": "BetterSEO",
+      "author": "CE Team",
+      "url": "https://github.com/GetSimpleCMS-CE-plugins/plugin-BetterSEO",
+      "note": "Functional inspiration only; independent implementation for Modo CMS."
+    }
+  ]
 }

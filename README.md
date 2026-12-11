@@ -206,6 +206,11 @@ php plugin-modo-seo/tests/analyzer-test.php
 
 ---
 
+## Inspiracja
+
+- **MetaRobots** — **Mike Henken**, [repo](https://github.com/GetSimpleCMS-CE-plugins/plugin-MetaRobots). Inspiracja funkcjonalna; implementacja dla Modo CMS została napisana od zera i nie kopiuje kodu oryginału.
+- **BetterSEO** — **CE Team**, [repo](https://github.com/GetSimpleCMS-CE-plugins/plugin-BetterSEO). Inspiracja funkcjonalna; implementacja dla Modo CMS została napisana od zera i nie kopiuje kodu oryginału.
+
 ## 8. Licencja
 
 MIT — szczegóły w pliku [LICENSE](LICENSE).
